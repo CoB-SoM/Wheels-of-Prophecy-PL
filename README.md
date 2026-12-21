@@ -35,4 +35,7 @@ LANGUAGE
 
 		DisplayString(Myself,~Some enchantment seems to be keeping you from approaching the head. You cannot immediately discern its source, though you sense that it is somewhere close by.~)
 ->
+
 		DisplayString(Myself,@10001)
+
+
