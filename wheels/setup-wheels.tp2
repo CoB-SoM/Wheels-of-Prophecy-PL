@@ -1,0 +1,57 @@
+BACKUP ~weidu_external/backup/wheels~
+SUPPORT ~http://gibberlings3.net/forums/index.php?showforum=156~
+VERSION ~v8.5~
+README ~wheels/readme-wheels.html~
+AUTO_EVAL_STRINGS
+AUTO_TRA ~weidu_external/lang/WHEELS/%s~
+
+
+
+ALWAYS
+  INCLUDE "wheels/lib/always.tph"
+END
+
+////////////////////////////////////////////////////////////////////
+////	Language commands
+//////////////////////////////////////////////////////////////////////
+
+LANGUAGE 
+"English" 
+"english"
+ ~wheels/lang/english/setup.tra~
+
+LANGUAGE 
+"Francais (Mornagest)"
+"french"
+ ~wheels/lang/english/setup.tra~
+ ~wheels/lang/french/setup.tra~
+
+LANGUAGE 
+"Simplified Chinese (c4_angel)"
+"schinese"
+ ~wheels/tra/english/setup.tra~
+ ~wheels/tra/schinese/setup.tra~
+
+LANGUAGE 
+"Russian (paladin84)"
+"russian"
+ ~wheels/lang/english/setup.tra~
+ ~wheels/lang/russian/setup.tra~
+
+LANGUAGE 
+"Polish (by Stars of Mystra, part of CoB Clan)"
+"polish"
+ ~wheels/lang/english/setup.tra~
+ ~wheels/lang/polish/setup.tra~
+
+ ///////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////
+BEGIN @1 // ~The Wheels of Prophecy~
+///////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////
+REQUIRE_PREDICATE GAME_IS "tob bgt bg2ee eet" @2
+FORBID_COMPONENT "setup-stratagems.tp2" 5900 @3
+OUTER_SPRINT component_loc ""
+LAF run STR_VAR file="wheels" location=lib END
+
+
